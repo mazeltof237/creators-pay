@@ -18,7 +18,7 @@
       [
         "expo-audio",
         {
-          "enableBackgroundPlayback": true,
+          "enableBackgroundPlayback": false,
           "enableBackgroundRecording": false,
           "recordAudioAndroid": false,
           "microphonePermission": false
@@ -27,8 +27,8 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Autoriser Creators Pay \u00e0 acc\u00e9der \u00e0 tes photos pour ta photo de profil et tes publications.",
-          "cameraPermission": "Autoriser Creators Pay \u00e0 prendre des photos pour tes publications.",
+          "photosPermission": "Autoriser Creators Pay à accéder à tes photos pour ta photo de profil et tes publications.",
+          "cameraPermission": "Autoriser Creators Pay à prendre des photos pour tes publications.",
           "microphonePermission": false
         }
       ]
