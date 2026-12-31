@@ -6,11 +6,6 @@
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "icon": "./assets/creators-pay-icon.png",
-    "splash": {
-      "image": "./assets/creators-pay-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#101522"
-    },
     "assetBundlePatterns": [
       "**/*"
     ],
@@ -38,7 +33,10 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/creators-pay-icon.png",
         "backgroundColor": "#101522"
-      }
+      },
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
     },
     "ios": {
       "bundleIdentifier": "com.creatorspay.mobile",
@@ -46,8 +44,9 @@
     },
     "extra": {
       "eas": {
-        "projectId": ""
+        "projectId": "e326dfa1-39bc-4114-bd97-402b66ceeab4"
       }
-    }
+    },
+    "owner": "mazeltof"
   }
 }
