@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Creators Pay",
+    "slug": "creators-pay-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/creators-pay-icon.png",
+    "splash": {
+      "image": "./assets/creators-pay-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#101522"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true,
+          "enableBackgroundRecording": false,
+          "recordAudioAndroid": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Autoriser Creators Pay \u00e0 acc\u00e9der \u00e0 tes photos pour ta photo de profil et tes publications.",
+          "cameraPermission": "Autoriser Creators Pay \u00e0 prendre des photos pour tes publications.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.creatorspay.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/creators-pay-icon.png",
+        "backgroundColor": "#101522"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.creatorspay.mobile",
+      "supportsTablet": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
